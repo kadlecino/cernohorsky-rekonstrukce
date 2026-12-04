@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Miroslav Černohorský – rekonstrukce bytových jader a koupelen | Hradec Králové</title>
+<meta name="description" content="Rekonstrukce bytových jader a koupelen na klíč. Voda, odpady, topení, elektro a sádrokarton od jednoho řemeslníka. Kratonohy, Hradec Králové a okolí.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#ffffff;
+  --paper-2:#f3f5f8;
+  --ink:#0f1b2d;
+  --ink-2:#55606f;
+  --line:#dde2ea;
+  --water:#2b6cb0;
+  --power:#d9a400;
+  --accent:#1d4ed8;
+  --accent-dk:#1e3a8a;
+  --white:#fff;
+  --mono:"IBM Plex Mono",ui-monospace,monospace;
+  --sans:"Instrument Sans",system-ui,sans-serif;
+  --r:6px;
+  --wrap:1160px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+.mono{font-family:var(--mono);font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-2)}
+h1,h2,h3{line-height:1.12;letter-spacing:-.02em;font-weight:700}
+h2{font-size:clamp(30px,4vw,44px);margin-bottom:14px}
+section{padding:96px 0}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:var(--r);font-weight:600;text-decoration:none;font-size:17px;border:2px solid transparent;transition:background .2s,transform .2s,border-color .2s;cursor:pointer;font-family:inherit}
+.btn:active{transform:translateY(1px)}
+.btn-main{background:var(--accent);color:var(--white)}
+.btn-main:hover{background:var(--accent-dk)}
+.btn-line{border-color:var(--ink);color:var(--ink);background:transparent}
+.btn-line:hover{background:var(--ink);color:var(--paper)}
+.btn svg{width:18px;height:18px}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-weight:700;font-size:18px;text-decoration:none;display:flex;flex-direction:column;line-height:1.15}
+.logo small{font-family:var(--mono);font-weight:400;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2)}
+nav{display:flex;gap:28px;align-items:center}
+nav a{text-decoration:none;font-weight:500;font-size:15px}
+nav a:hover{color:var(--accent)}
+.tel-top{font-weight:700;color:var(--accent)!important}
+
+/* hero */
+.hero{padding:64px 0 88px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(38px,5.4vw,64px);margin:18px 0 22px}
+.hero p.lead{font-size:20px;color:var(--ink-2);max-width:32ch;margin-bottom:30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:36px}
+.facts{display:flex;flex-wrap:wrap;gap:0;border-top:1px solid var(--line)}
+.facts div{padding:16px 22px 0 0;margin-right:22px;border-right:1px solid var(--line)}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font-size:22px}
+.facts span{font-size:14px;color:var(--ink-2)}
+.stars{color:#f5b400;letter-spacing:2px}
+
+/* plan */
+.plan{background:var(--white);border:1px solid var(--line);border-radius:10px;box-shadow:0 18px 40px rgba(15,27,45,.08);padding:22px 22px 16px;position:relative}
+.plan-head{display:flex;justify-content:space-between;margin-bottom:10px}
+.plan svg{width:100%;height:auto}
+.legend{display:flex;flex-wrap:wrap;gap:18px;margin-top:12px;font-family:var(--mono);font-size:12px;color:var(--ink-2)}
+.legend i{display:inline-block;width:22px;height:0;border-top:3px solid;vertical-align:middle;margin-right:7px}
+.l-water{border-color:var(--water)!important}
+.l-power{border-color:var(--power)!important;border-top-style:dashed!important}
+.l-waste{border-color:#8a6a4f!important}
+.l-wall{border-color:var(--ink)!important}
+.fade{opacity:0;animation:fade .6s ease 1.3s forwards}@keyframes fade{to{opacity:1}}
+.draw{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:draw 1.6s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.draw{animation:none;stroke-dashoffset:0}.fade{animation:none;opacity:1}}
+
+/* services */
+.services{background:var(--paper-2);color:var(--ink)}
+.services .mono{color:var(--ink-2)}
+.svc-head{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end;margin-bottom:48px}
+.svc-head p{color:var(--ink-2);font-size:18px}
+.svc-list{list-style:none;border-top:1px solid var(--line)}
+.svc-list li{display:grid;grid-template-columns:70px 1fr 1.3fr;gap:24px;padding:26px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.svc-list .n{font-family:var(--mono);color:var(--accent);font-size:14px}
+.svc-list h3{font-size:24px;font-weight:600}
+.svc-list p{color:var(--ink-2)}
+.svc-list li.main h3{color:var(--accent)}
+
+/* work */
+.work-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:36px;flex-wrap:wrap}
+.work-head p{color:var(--ink-2);max-width:46ch}
+.gallery{display:grid;grid-template-columns:1.15fr 1fr 1fr;grid-template-rows:300px 300px;gap:16px}
+.gallery figure:nth-child(1){grid-row:span 2}
+.gallery figure:nth-child(2){grid-row:span 2}
+ .gallery figure{position:relative;cursor:zoom-in;border-radius:10px;overflow:hidden;background:var(--paper-2)}
+.gallery img{object-fit:cover;width:100%;height:100%;transition:transform .5s}
+.gallery figure:hover img{transform:scale(1.03)}
+.gallery figcaption{position:absolute;left:12px;bottom:12px;background:rgba(255,255,255,.92);color:var(--ink);font-family:var(--mono);font-size:12px;padding:5px 9px;border-radius:4px}
+.lb{position:fixed;inset:0;background:rgba(10,11,12,.92);display:none;align-items:center;justify-content:center;z-index:50;padding:24px;cursor:zoom-out}
+.lb.on{display:flex}
+.lb img{max-height:90vh;width:auto;border-radius:var(--r)}
+
+/* steps */
+.steps{background:var(--paper-2)}
+.step-row{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:40px;border-top:2px solid var(--ink)}
+.step-row div{padding:24px 24px 0 0;position:relative}
+.step-row div::before{content:"";position:absolute;top:-8px;left:0;width:14px;height:14px;border-radius:50%;background:var(--accent);border:3px solid var(--paper-2)}
+.step-row b{display:block;font-size:20px;margin:8px 0 6px}
+.step-row p{color:var(--ink-2);font-size:16px}
+
+/* reviews */
+.rev-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
+.score{font-size:88px;font-weight:700;letter-spacing:-.04em;line-height:1}
+.score-sub{display:flex;align-items:center;gap:10px;margin:10px 0 22px;color:var(--ink-2)}
+.score-sub .stars{font-size:22px}
+.quotes{display:grid;gap:16px}
+blockquote{background:var(--paper-2);border-color:var(--paper-2)!important;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:var(--r);padding:24px 26px}
+blockquote p{font-size:19px;margin-bottom:12px}
+blockquote cite{font-style:normal;font-family:var(--mono);font-size:13px;color:var(--ink-2)}
+.glink{font-weight:600;color:var(--accent)}
+
+/* contact */
+.contact{background:var(--paper-2);color:var(--ink)}
+.contact .mono{color:var(--ink-2)}
+.c-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px}
+.big-tel{display:block;font-size:clamp(36px,5vw,56px);font-weight:700;letter-spacing:-.02em;text-decoration:none;color:var(--accent);margin:18px 0 6px}
+.c-info{list-style:none;margin-top:28px;border-top:1px solid var(--line)}
+.c-info li{padding:14px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:16px}
+.c-info span{color:var(--ink-2)}
+.c-info a{text-decoration:none}
+.c-info a:hover{text-decoration:underline}
+form{background:var(--white);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:32px;box-shadow:0 12px 32px rgba(15,27,45,.06)}
+form h3{font-size:24px;margin-bottom:6px}
+form > p{color:var(--ink-2);margin-bottom:20px;font-size:15px}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:block;font-size:14px;font-weight:600;margin-bottom:14px}
+input,select,textarea{display:block;width:100%;margin-top:6px;padding:12px 14px;border:1px solid var(--line);border-radius:var(--r);font:inherit;font-size:16px;background:var(--white);color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+textarea{min-height:110px;resize:vertical}
+input[type=file]{padding:10px;background:var(--paper-2)}
+form .btn{width:100%;justify-content:center;margin-top:6px}
+
+footer{background:var(--ink);color:#b6c0cf;padding:26px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+.mbar{display:none}
+
+@media (max-width:900px){
+  nav a:not(.tel-top){display:none}
+  .hero{padding:40px 0 64px}
+  .hero-grid,.svc-head,.rev-grid,.c-grid{grid-template-columns:1fr;gap:36px}
+  .svc-list li{grid-template-columns:44px 1fr;gap:6px 14px}
+  .svc-list li p{grid-column:2}
+  .gallery{grid-template-columns:1fr 1fr;grid-template-rows:340px 220px 220px}
+  .gallery figure:nth-child(1){grid-column:span 2;grid-row:auto}
+  .gallery figure:nth-child(2){grid-row:span 2}
+  .step-row{grid-template-columns:1fr 1fr;row-gap:32px;border-top:0}
+  .step-row div{border-top:2px solid var(--ink)}
+  section{padding:68px 0}
+  .f2{grid-template-columns:1fr}
+  body{padding-bottom:72px}
+  .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;gap:10px;padding:10px 12px;background:var(--paper);border-top:1px solid var(--line)}
+  .mbar a{flex:1;justify-content:center}
+}
+@media (max-width:520px){
+  .facts div{border-right:0;padding-right:0;margin-right:24px}
+  .step-row{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="wrap bar">
+  <a href="#" class="logo">Miroslav Černohorský<small>Rekonstrukce · voda · elektro</small></a>
+  <nav>
+   <a href="#sluzby">Co dělám</a>
+   <a href="#prace">Ukázky</a>
+   <a href="#recenze">Recenze</a>
+   <a href="#kontakt">Kontakt</a>
+   <a href="tel:+420773685517" class="tel-top">773 685 517</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="hero">
+ <div class="wrap hero-grid">
+  <div>
+   <span class="mono">Kratonohy · Hradec Králové a okolí</span>
+   <h1>Rekonstrukce bytových jader a koupelen</h1>
+   <p class="lead">Voda, odpady, topení, elektro i sádrokarton. Celou koupelnu udělá jeden řemeslník.</p>
+   <div class="cta">
+    <a href="tel:+420773685517" class="btn btn-main"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Zavolat 773 685 517</a>
+    <a href="#kontakt" class="btn btn-line">Poslat poptávku</a>
+   </div>
+   <div class="facts">
+    <div><b><span class="stars">★</span> 4,8</b><span>hodnocení na Googlu</span></div>
+    <div><b>od 2018</b><span>vlastní živnost</span></div>
+    <div><b>1 člověk</b><span>od rozvodů po sádrokarton</span></div>
+   </div>
+  </div>
+
+  <figure class="plan" aria-label="Půdorys bytového jádra s rozvody vody, odpadu a elektřiny">
+   <div class="plan-head"><span class="mono">Bytové jádro · půdorys</span><span class="mono">1 : 25</span></div>
+   <svg viewBox="0 0 480 340" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V6" stroke="#17191c" stroke-width="1.2"/></pattern></defs>
+    <g stroke="#eef1f5" stroke-width="1">
+     <path d="M0 40H480M0 80H480M0 120H480M0 160H480M0 200H480M0 240H480M0 280H480M0 320H480"/>
+     <path d="M40 0V340M80 0V340M120 0V340M160 0V340M200 0V340M240 0V340M280 0V340M320 0V340M360 0V340M400 0V340M440 0V340"/>
+    </g>
+    <!-- walls -->
+    <g stroke="#17191c" stroke-width="7">
+     <path class="draw" style="--len:1300" d="M40 30H440V170H300V310H40Z"/>
+     <path class="draw" style="--len:200" d="M300 30V170"/>
+    </g>
+    <!-- doors -->
+    <g stroke="#ffffff" stroke-width="9"><path d="M150 310H214"/><path d="M332 170H382"/></g>
+    <g stroke="#17191c" stroke-width="1.5"><path d="M150 310V246A64 64 0 0 1 214 310"/><path d="M332 170V220A50 50 0 0 0 382 170"/></g>
+    <!-- riser -->
+    <rect x="250" y="37" width="44" height="40" fill="url(#hatch)" stroke="#17191c" stroke-width="2"/>
+    <!-- fixtures -->
+    <g stroke="#17191c" stroke-width="2" fill="#fff">
+     <rect x="50" y="40" width="178" height="72" rx="12"/>
+     <rect x="62" y="50" width="154" height="52" rx="24"/>
+     <rect x="246" y="150" width="47" height="70" rx="4"/>
+     <ellipse cx="266" cy="185" rx="14" ry="24"/>
+     <rect x="48" y="240" width="62" height="62" rx="4"/>
+     <circle cx="79" cy="271" r="21"/>
+     <rect x="392" y="40" width="40" height="16" rx="3"/>
+     <path d="M396 56h32v26a16 20 0 0 1-32 0z"/>
+    </g>
+    <!-- waste -->
+    <path class="draw" style="--len:700;animation-delay:.6s" stroke="#8a6a4f" stroke-width="5" d="M206 112V128H262V77M246 200H262V128M110 286H130V128H206M412 100V124H320V60H294"/>
+    <!-- water -->
+    <path class="draw" style="--len:600;animation-delay:.9s" stroke="#1d4ed8" stroke-width="3.5" d="M282 77V160M282 120H240V112M294 46H412V40"/>
+    <!-- power -->
+    <g class="fade" stroke="#d9a400" stroke-width="3" stroke-dasharray="9 7">
+     <path d="M146 302H34" stroke="none"/>
+     <path d="M150 300H46V200H170M170 200V182M46 230H44M220 200H240V168"/>
+    </g>
+    <g class="fade" fill="#d9a400" stroke="none"><circle cx="170" cy="182" r="7"/><circle cx="240" cy="168" r="5"/><circle cx="46" cy="248" r="5"/></g>
+    <g font-family="IBM Plex Mono,monospace" font-size="11" fill="#4a4d52" stroke="none">
+     <text x="118" y="80">VANA</text><text x="176" y="240">UMYVADLO</text><text x="140" y="276">PRAČKA</text><text x="364" y="110">WC</text><text x="250" y="94">ŠACHTA</text><text x="178" y="176">SVĚTLO</text>
+    </g>
+   </svg>
+   <figcaption class="legend">
+    <span><i class="l-water"></i>voda</span>
+    <span><i class="l-waste"></i>odpad</span>
+    <span><i class="l-power"></i>elektro</span>
+    <span><i class="l-wall"></i>sádrokarton</span>
+   </figcaption>
+  </figure>
+ </div>
+</section>
+
+<section class="services" id="sluzby">
+ <div class="wrap">
+  <div class="svc-head">
+   <div><span class="mono">Co dělám</span><h2>Celé jádro od jednoho řemeslníka</h2></div>
+   <p>Nemusíte shánět instalatéra, elektrikáře a sádrokartonáře zvlášť. Rozvody, příčky i finální montáž udělám sám, takže na sebe nikdo nečeká.</p>
+  </div>
+  <ul class="svc-list">
+   <li class="main"><span class="n">01</span><h3>Rekonstrukce bytových jader a koupelen</h3><p>Výměna umakartového jádra za zděnou nebo sádrokartonovou koupelnu. Veškeré rekonstrukce bytu.</p></li>
+   <li><span class="n">02</span><h3>Voda a odpady</h3><p>Nové rozvody vody a odpadů, napojení vany, sprchy, umyvadla, WC a pračky.</p></li>
+   <li><span class="n">03</span><h3>Topení</h3><p>Rozvody topení, radiátory a jejich výměna.</p></li>
+   <li><span class="n">04</span><h3>Elektroinstalace</h3><p>Nové rozvody, zásuvky, vypínače a osvětlení v koupelně i v bytě.</p></li>
+   <li><span class="n">05</span><h3>Sádrokarton</h3><p>Příčky, předstěny, podhledy a zakrytí instalací.</p></li>
+  </ul>
+ </div>
+</section>
+
+<section id="prace">
+ <div class="wrap">
+  <div class="work-head">
+   <div><span class="mono">Ukázky práce</span><h2>Hotové koupelny a WC</h2></div>
+   <p>Pár realizací z bytů v okolí Hradce Králové. Kliknutím fotku zvětšíte.</p>
+  </div>
+  <div class="gallery">
+   <figure><img src="foto/f4.webp" alt="Koupelna s dvojitým umyvadlem a podsvíceným zrcadlem" loading="lazy" width="800" height="1066"><figcaption>Koupelna</figcaption></figure>
+   <figure><img src="foto/f2.webp" alt="Sprchový kout se sprchovým panelem" loading="lazy" width="800" height="1066"><figcaption>Sprchový kout</figcaption></figure>
+   <figure><img src="foto/f3.webp" alt="WC se závěsnou mísou a oranžovým obkladem" loading="lazy" width="800" height="1066"><figcaption>WC</figcaption></figure>
+   <figure><img src="foto/f1.webp" alt="WC se závěsnou mísou a vínovým obkladem" loading="lazy" width="800" height="1066"><figcaption>WC</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="steps">
+ <div class="wrap">
+  <span class="mono">Jak to probíhá</span>
+  <h2>Od telefonu po hotovou koupelnu</h2>
+  <div class="step-row">
+   <div><span class="mono">Krok 1</span><b>Zavoláte nebo napíšete</b><p>Stačí pár vět a klidně fotka současného stavu.</p></div>
+   <div><span class="mono">Krok 2</span><b>Přijedu se podívat</b><p>Domluvíme rozsah práce, materiál a termín.</p></div>
+   <div><span class="mono">Krok 3</span><b>Dostanete cenu</b><p>Víte předem, kolik to bude stát.</p></div>
+   <div><span class="mono">Krok 4</span><b>Hotová koupelna</b><p>Rozvody, příčky i montáž dělám sám od začátku do konce.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="recenze">
+ <div class="wrap rev-grid">
+  <div>
+   <span class="mono">Recenze na Googlu</span>
+   <div class="score" style="margin-top:14px">4,8</div>
+   <div class="score-sub"><span class="stars">★★★★★</span><span>z 5 recenzí</span></div>
+   <a class="glink" href="https://www.google.com/maps/place/?q=place_id:ChIJM5x-TawvDEcR8_HKbvREzrc" target="_blank" rel="noopener">Všechny recenze na Googlu →</a>
+  </div>
+  <div class="quotes">
+   <blockquote><p>„Bezva pán, kterej ví, co dělá. Jednání s ním je v pohodě a dá se s ním domluvit.“</p><cite>Denis Sellner · Google</cite></blockquote>
+   <blockquote><p>„Veliká spokojenost, ochota, rychlost a příjemné vystupování.“</p><cite>Michal Trnka · Google</cite></blockquote>
+  </div>
+ </div>
+</section>
+
+<section class="contact" id="kontakt">
+ <div class="wrap c-grid">
+  <div>
+   <span class="mono">Kontakt</span>
+   <h2>Chystáte novou koupelnu?</h2>
+   <p style="color:var(--ink-2)">Zavolejte, nebo pošlete poptávku. Ozvu se zpátky.</p>
+   <a class="big-tel" href="tel:+420773685517">773 685 517</a>
+   <ul class="c-info">
+    <li><span>E-mail</span><a href="mailto:cernohorskym@seznam.cz">cernohorskym@seznam.cz</a></li>
+    <li><span>Adresa</span><span style="color:inherit">Kratonohy 190, 503 24</span></li>
+    <li><span>Působím</span><span style="color:inherit">Hradec Králové a okolí</span></li>
+    <li><span>IČO</span><span style="color:inherit">88358585</span></li>
+    <li><span>Facebook</span><a href="https://www.facebook.com/Kvalitni" target="_blank" rel="noopener">facebook.com/Kvalitni</a></li>
+   </ul>
+  </div>
+  <form action="https://formsubmit.co/cernohorskym@seznam.cz" method="POST" enctype="multipart/form-data">
+   <input type="hidden" name="_subject" value="Nová poptávka z webu">
+   <input type="hidden" name="_captcha" value="false">
+   <input type="hidden" name="_template" value="table">
+   <h3>Poptávka</h3>
+   <p>Popište, co potřebujete. Fotka současného stavu pomůže s cenou.</p>
+   <div class="f2">
+    <label>Jméno<input name="jmeno" required autocomplete="name"></label>
+    <label>Telefon<input name="telefon" type="tel" required autocomplete="tel"></label>
+   </div>
+   <div class="f2">
+    <label>Obec<input name="obec" autocomplete="address-level2"></label>
+    <label>Co potřebujete
+     <select name="typ">
+      <option>Rekonstrukce jádra / koupelny</option>
+      <option>Voda a odpady</option>
+      <option>Topení</option>
+      <option>Elektro</option>
+      <option>Sádrokarton</option>
+      <option>Jiné</option>
+     </select>
+    </label>
+   </div>
+   <label>Popis<textarea name="popis" placeholder="Např. panelák, umakartové jádro, chceme sprchový kout místo vany…"></textarea></label>
+   <label>Fotka (nepovinné)<input type="file" name="foto" accept="image/*"></label>
+   <button class="btn btn-main" type="submit">Odeslat poptávku</button>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap"><span>© 2026 Miroslav Černohorský · IČO 88358585</span><span>Rekonstrukce bytových jader · Hradec Králové a okolí</span></div>
+</footer>
+
+<div class="mbar">
+ <a href="tel:+420773685517" class="btn btn-main">Zavolat</a>
+ <a href="#kontakt" class="btn btn-line">Poptávka</a>
+</div>
+
+<div class="lb" id="lb"><img alt=""></div>
+<script>
+const lb=document.getElementById('lb'),li=lb.querySelector('img');
+document.querySelectorAll('.gallery figure').forEach(f=>f.addEventListener('click',()=>{const i=f.querySelector('img');li.src=i.src;li.alt=i.alt;lb.classList.add('on')}));
+lb.addEventListener('click',()=>lb.classList.remove('on'));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
+</script>
+</body>
+</html>
